@@ -481,3 +481,26 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   .login-card-branded { width: min(100%, 460px); padding: 14px 18px; }
   .login-card-logo { width: min(175px, 58%); }
 }
+
+
+/* Premium hero artwork: desktop only; login controls remain live HTML. */
+@media (min-width: 761px) {
+  .login-branded {
+    background-color: #061b5d;
+    background-image:
+      linear-gradient(90deg, rgb(3 18 66 / 18%) 0%, rgb(3 18 66 / 5%) 48%, rgb(3 18 66 / 12%) 100%),
+      url("/task-manager-login-hero.svg");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .login-branded::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgb(3 17 63 / 14%) 0%, transparent 44%, rgb(3 17 63 / 8%) 100%);
+  }
+  .login-hero { text-shadow: 0 2px 14px rgb(0 12 48 / 20%); }
+}
