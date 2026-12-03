@@ -299,3 +299,6 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   .login-input-wrap { min-height: 48px; }
   .login-input-wrap input { height: 44px; }
 }
+
+.app-shell-brand { display: grid; align-content: start; gap: 8px; }
+.app-shell-logo { display: block; width: 100%; max-width: 176px; height: auto; object-fit: contain; }
