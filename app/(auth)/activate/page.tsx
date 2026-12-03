@@ -29,6 +29,8 @@ export default async function ActivatePage({
   return (
     <main className="auth-utility-page">
       <section className="auth-utility-card">
+        <img src="/task-manager-logo-dark.svg" alt="Task Manager" className="auth-utility-logo" />
+        <p className="auth-utility-eyebrow">INTERNAL TASK MANAGEMENT</p>
         <h1>Aktivasi Akun</h1>
         <p className="muted">{profile.full_name}{email ? ` · ${email}` : ""}</p>
         <p>Buat password untuk menyelesaikan aktivasi akun.</p>
