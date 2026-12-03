@@ -9,9 +9,10 @@ export default async function SetPasswordPage({
   const { error } = await searchParams;
 
   return (
-    <main className="login">
-      <section className="login-card">
+    <main className="auth-utility-page">
+      <section className="auth-utility-card">
         <RecoverySessionBridge />
+        <h1>Buat Password</h1>
         {error ? <p className="notice error">{error}</p> : null}
         <form action={setPassword} className="form section">
           <div className="field">
