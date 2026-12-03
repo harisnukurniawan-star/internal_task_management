@@ -133,6 +133,22 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   box-shadow: 0 28px 90px #00164d55, 0 2px 8px #ffffff70 inset;
   color: #10275f;
 }
+.auth-utility-logo {
+  display: block;
+  width: min(250px, 72%);
+  height: auto;
+  max-height: 76px;
+  object-fit: contain;
+  margin: 0 auto 10px;
+}
+.auth-utility-eyebrow {
+  margin: 0 0 18px;
+  color: #17469c !important;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .2em;
+}
 .auth-utility-card h1 {
   margin: 0 0 14px;
   color: #102b70;
