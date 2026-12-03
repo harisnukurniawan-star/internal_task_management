@@ -2,8 +2,8 @@ import { ActivationForm } from "./activation-form";
 
 export default function ActivateAccountPage() {
   return (
-    <main className="login">
-      <section className="login-card">
+    <main className="auth-utility-page">
+      <section className="auth-utility-card">
         <h1>Aktivasi Akun</h1>
         <p className="muted">
           Masukkan email yang sudah didaftarkan administrator. Kami akan mengirim link aktivasi ke email tersebut.
