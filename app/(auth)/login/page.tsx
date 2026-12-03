@@ -8,7 +8,15 @@ export default async function LoginPage({
   const { error, message } = await searchParams;
 
   return (
-    <main className="login-branded">
+    <>
+      <link
+        rel="preload"
+        href="/task-manager-login-wallpaper.webp"
+        as="image"
+        type="image/webp"
+        fetchPriority="high"
+      />
+      <main className="login-branded">
       <section className="login-hero" aria-label="Task Manager introduction">
         <div className="login-brand-lockup">
           <img src="/task-manager-logo.svg" alt="Task Manager" className="login-hero-logo" />
@@ -43,6 +51,7 @@ export default async function LoginPage({
           Belum punya password? Kirim link aktivasi ke email yang sudah didaftarkan administrator.
         </p>
       </section>
-    </main>
+      </main>
+    </>
   );
 }
