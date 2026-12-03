@@ -48,23 +48,8 @@ export function AppShell({
   return (
     <div className="shell">
       <aside className="sidebar">
-        <div className="brand">
-          <div
-            role="img"
-            aria-label="Task Manager"
-            style={{
-              color: "#fff",
-              fontFamily: '"Arial Black", "Arial", sans-serif',
-              fontWeight: 900,
-              fontSize: 28,
-              lineHeight: 1,
-              letterSpacing: "-0.8px",
-              marginBottom: 8,
-            }}
-          >
-            <span aria-hidden="true" style={{ display: "block" }}>TASK</span>
-            <span aria-hidden="true" style={{ display: "block" }}>MANAGER</span>
-          </div>
+        <div className="brand app-shell-brand">
+          <img src="/task-manager-logo.svg" alt="Task Manager" className="app-shell-logo" />
           <small>{name} · {roleLabel}</small>
         </div>
         <nav className="nav">
