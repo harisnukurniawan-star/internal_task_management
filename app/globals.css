@@ -114,6 +114,57 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 @media(max-width:900px){.shell{grid-template-columns:1fr}.sidebar{position:relative}.cards{grid-template-columns:1fr 1fr}.grid-2{grid-template-columns:1fr}.form-row.three{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.main{padding:14px}.sidebar{padding:14px}.cards,.form-row,.form-row.three{grid-template-columns:1fr}.topbar{display:block}.page-title h1{font-size:22px}th,td{padding:9px 10px}.activation-card{padding:17px}.activation-toast{top:14px;right:16px;left:16px;width:auto}}
 
+
+.auth-utility-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #071f69 url("/task-manager-login-wallpaper.svg") center / cover no-repeat;
+}
+.auth-utility-card {
+  width: min(100%, 520px);
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid #ffffffc9;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #fff 0%, #f6f9ff 100%);
+  box-shadow: 0 28px 90px #00164d55, 0 2px 8px #ffffff70 inset;
+  color: #10275f;
+}
+.auth-utility-card h1 {
+  margin: 0 0 14px;
+  color: #102b70;
+  font-size: clamp(22px, 3vw, 28px);
+  line-height: 1.2;
+  font-weight: 900;
+}
+.auth-utility-card p {
+  color: #405578;
+  line-height: 1.5;
+}
+.auth-utility-card .field label { color: #102b70; font-weight: 800; }
+.auth-utility-card .field input {
+  min-height: 48px;
+  border: 1.5px solid #b8cbed;
+  border-radius: 12px;
+  background: #f2f6ff;
+}
+.auth-utility-card .form .btn,
+.auth-utility-card .section-sm .btn {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+.auth-utility-card .form .btn { background: linear-gradient(105deg, #078fe9 0%, #1248c8 48%, #071e79 100%); }
+.auth-utility-card .section-sm { margin-top: 18px; }
+@media (max-width: 560px) {
+  .auth-utility-page { padding: 16px; }
+  .auth-utility-card { padding: 24px 18px; border-radius: 20px; }
+}
+
 .login-branded {
   min-height: 100vh;
   min-height: 100dvh;
