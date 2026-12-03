@@ -23,7 +23,7 @@ export default async function LoginPage({
       </section>
 
       <section className="login-card login-card-branded" aria-label="Login">
-        <img src="/task-manager-logo.svg" alt="Task Manager" className="login-card-logo" />
+        <img src="/task-manager-logo-dark.svg" alt="Task Manager" className="login-card-logo" />
         <h1>Internal Task Management</h1>
         <p className="login-intro">Masuk menggunakan email dan password akun yang telah didaftarkan administrator.</p>
         {error ? <p className="notice error">{error}</p> : null}
