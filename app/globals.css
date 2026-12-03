@@ -491,7 +491,8 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   .login-branded {
     background-color: #061b5d;
     background-image: url("/task-manager-login-background-4k.avif");
-    background-size: cover;
+    /* Artwork file is a full-canvas 16:9 composition: scale it across the full login viewport. */
+    background-size: 100% 100%;
     background-position: center center;
     background-repeat: no-repeat;
   }
