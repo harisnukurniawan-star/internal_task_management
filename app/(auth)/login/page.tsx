@@ -8,7 +8,7 @@ export default async function LoginPage({
   const { error, message } = await searchParams;
 
   return (
-    <main className="login login-branded">
+    <main className="login-branded">
       <section className="login-hero" aria-label="Task Manager introduction">
         <div className="login-brand-lockup">
           <img src="/task-manager-logo.svg" alt="Task Manager" className="login-hero-logo" />
@@ -22,7 +22,7 @@ export default async function LoginPage({
         <div className="login-hero-footnote">PLAN · TRACK · DELIVER</div>
       </section>
 
-      <section className="login-card login-card-branded" aria-label="Login">
+      <section className="login-card-branded" aria-label="Login">
         <img src="/task-manager-logo-dark.svg" alt="Task Manager" className="login-card-logo" />
         <h1>Internal Task Management</h1>
         <p className="login-intro">Masuk menggunakan email dan password akun yang telah didaftarkan administrator.</p>
