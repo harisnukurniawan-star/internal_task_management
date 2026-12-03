@@ -28,8 +28,8 @@ export default async function ResetPasswordPage({
   }
 
   return (
-    <main className="login">
-      <section className="login-card">
+    <main className="auth-utility-page">
+      <section className="auth-utility-card">
         <h1>Reset Password</h1>
         {error ? <p className="notice error">{error}</p> : null}
 
