@@ -486,16 +486,19 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 
 
 
-/* Full 4K login backdrop; live login card stays HTML. */
+/* Use the existing full-canvas vector hero as a reliable, crisp backdrop.
+   Keep the live headline/brand copy visible over the left illustration. */
 @media (min-width: 761px) {
   .login-branded {
     background-color: #061b5d;
-    background-image: url("/task-manager-login-background-4k.avif");
-    /* Artwork file is a full-canvas 16:9 composition: scale it across the full login viewport. */
-    background-size: 100% 100%;
+    background-image: url("/task-manager-login-hero.svg");
+    background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
   }
-  .login-hero > * { opacity: 0; pointer-events: none; }
+  .login-hero > * {
+    opacity: 1;
+    pointer-events: auto;
+  }
   .login-card-branded { position: relative; z-index: 2; }
 }
