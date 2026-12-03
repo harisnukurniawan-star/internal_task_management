@@ -122,11 +122,7 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   display: grid;
   place-items: center;
   padding: 24px;
-  background-color: #071f69;
-  background-image: url("/task-manager-login-wallpaper.webp");
-  background-position: center center;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
+  background: #071f69;
 }
 .auth-utility-card {
   width: min(100%, 520px);
@@ -199,7 +195,11 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   overflow: hidden;
   position: relative;
   isolation: isolate;
-  background: #071f69 url("/task-manager-login-wallpaper.svg") center / cover no-repeat;
+  background-color: #071f69;
+  background-image: url("/task-manager-login-wallpaper.webp");
+  background-position: center center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
   font-family: Arial, Helvetica, sans-serif;
 }
 .login-hero {
