@@ -268,7 +268,8 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   box-shadow: 0 1px 2px #102b700d;
 }
 .login-card-branded .login-guest:hover,.login-card-branded .login-activation:hover { background: #edf5ff; border-color: #7fa8e8; }
-.login-action-icon { display: inline-flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1; color: #17489d; }
+.login-action-icon { display: inline-flex; align-items: center; justify-content: center; width: 23px; height: 23px; color: #17489d; }
+.login-action-icon svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .login-guest-note { margin: 9px 0 22px; color: #425a80; font-size: 12px; line-height: 1.45; text-align: center; }
 .login-activation { width: 100%; margin-top: 0; }
 .login-activation-help { margin: 10px auto 0; max-width: 440px; color: #405578; font-size: 12px; }
