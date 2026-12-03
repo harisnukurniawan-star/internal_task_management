@@ -30,9 +30,10 @@ export default async function ResetPasswordPage({
   return (
     <main className="auth-utility-page">
       <section className="auth-utility-card">
+        <img src="/task-manager-logo-dark.svg" alt="Task Manager" className="auth-utility-logo" />
+        <p className="auth-utility-eyebrow">INTERNAL TASK MANAGEMENT</p>
         <h1>Reset Password</h1>
         {error ? <p className="notice error">{error}</p> : null}
-
         <form action={resetPassword} className="form section">
           <div className="field">
             <label>Password baru</label>
