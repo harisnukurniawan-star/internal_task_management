@@ -485,16 +485,15 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 
 
 
-/* High-resolution hero artwork: live login controls remain HTML. */
+
+/* Full 4K login backdrop; live login card stays HTML. */
 @media (min-width: 761px) {
   .login-branded {
     background-color: #061b5d;
-    background-image:
-      url("/task-manager-login-hero-4k.avif"),
-      linear-gradient(112deg, #061b5d 0%, #08266f 48%, #073b9b 100%);
-    background-size: 55.7% 100%, cover;
-    background-position: left center, center center;
-    background-repeat: no-repeat, no-repeat;
+    background-image: url("/task-manager-login-background-4k.avif");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
   }
   .login-hero > * { opacity: 0; pointer-events: none; }
   .login-card-branded { position: relative; z-index: 2; }
