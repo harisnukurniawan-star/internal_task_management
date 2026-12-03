@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap');
+
 :root {
   --navy: #2a3587;
   --navy2: #24307b;
@@ -117,7 +119,6 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 @media(max-width:560px){.main{padding:14px}.sidebar{padding:14px}.cards,.form-row,.form-row.three{grid-template-columns:1fr}.topbar{display:block}.page-title h1{font-size:22px}th,td{padding:9px 10px}.activation-card{padding:17px}.activation-toast{top:14px;right:16px;left:16px;width:auto}}
 
 /* Task Manager brand refresh — login only */
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap');
 :root {
   --brand-navy: #071f69;
   --brand-blue: #123d9e;
