@@ -464,3 +464,20 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   .login-guest-note { margin: 2px 0 6px; }
   .login-activation-help { margin-top: 4px; }
 }
+
+
+/* Compact the login card only; preserve the approved hero and background layout. */
+@media (min-width: 761px) {
+  .login-card-branded {
+    width: min(100%, 480px);
+    padding: clamp(18px, 1.8vw, 26px);
+    border-radius: 22px;
+  }
+  .login-card-logo { width: min(205px, 62%); }
+  .login-card-branded h1 { font-size: clamp(18px, 1.35vw, 22px); }
+  .login-intro { max-width: 390px; }
+}
+@media (min-width: 761px) and (max-height: 700px) {
+  .login-card-branded { width: min(100%, 460px); padding: 14px 18px; }
+  .login-card-logo { width: min(175px, 58%); }
+}
