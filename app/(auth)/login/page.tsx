@@ -36,7 +36,7 @@ export default async function LoginPage({
         </div>
 
         <a className="btn secondary login-activation" href="/activate-account">
-          <span className="login-action-icon" aria-hidden="true">⌁</span>
+          <span className="login-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8 3 3-3 3-2-2-2 2 2 2-3 3"/></svg></span>
           Aktivasi Akun
         </a>
         <p className="muted small activation-help login-activation-help">
