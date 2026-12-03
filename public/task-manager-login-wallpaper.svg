@@ -1,42 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" role="img" aria-label="Task Manager login background">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1672" y2="941" gradientUnits="userSpaceOnUse"><stop stop-color="#07347e"/><stop offset=".48" stop-color="#092b78"/><stop offset="1" stop-color="#071d63"/></linearGradient>
- <radialGradient id="glow1" cx="0" cy="0" r="1" gradientTransform="matrix(740 400 -390 720 100 70)" gradientUnits="userSpaceOnUse"><stop stop-color="#087de0" stop-opacity=".95"/><stop offset="1" stop-color="#087de0" stop-opacity="0"/></radialGradient>
- <radialGradient id="glow2" cx="0" cy="0" r="1" gradientTransform="matrix(560 350 -290 470 1670 100)" gradientUnits="userSpaceOnUse"><stop stop-color="#1647d7" stop-opacity=".85"/><stop offset="1" stop-color="#1647d7" stop-opacity="0"/></radialGradient>
- <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d8f4"/><stop offset=".5" stop-color="#168dff"/><stop offset="1" stop-color="#6bcfff"/></linearGradient>
- <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#36bfff" stop-opacity=".5"/><stop offset="1" stop-color="#07286e" stop-opacity=".05"/></linearGradient>
- <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c7cf0"/><stop offset="1" stop-color="#061d6b"/></linearGradient>
- <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#2dd8ff" opacity=".65"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="15"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1672" y2="941" gradientUnits="userSpaceOnUse"><stop stop-color="#087bd2"/><stop offset=".34" stop-color="#073783"/><stop offset=".72" stop-color="#092a78"/><stop offset="1" stop-color="#071c60"/></linearGradient>
+ <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(770 450 -360 615 80 30)" gradientUnits="userSpaceOnUse"><stop stop-color="#06baf5" stop-opacity=".92"/><stop offset=".48" stop-color="#087ce0" stop-opacity=".48"/><stop offset="1" stop-color="#087ce0" stop-opacity="0"/></radialGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00e6f5"/><stop offset=".55" stop-color="#08aef1"/><stop offset="1" stop-color="#1686ed"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38caff" stop-opacity=".8"/><stop offset=".45" stop-color="#1165bf" stop-opacity=".55"/><stop offset="1" stop-color="#071d63" stop-opacity=".95"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#168df0"/><stop offset="1" stop-color="#071a60"/></linearGradient>
+ <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#04e7f4"/><stop offset=".5" stop-color="#087fe7"/><stop offset="1" stop-color="#36d5ff"/></linearGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5af4b1"/><stop offset="1" stop-color="#00a985"/></linearGradient>
+ <filter id="glowFx" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#38d7ff" opacity=".55"/></pattern>
 </defs>
-<path fill="url(#bg)" d="M0 0h1672v941H0z"/><path fill="url(#glow1)" d="M0 0h1672v941H0z"/><path fill="url(#glow2)" d="M0 0h1672v941H0z"/>
-<path d="M0 0h730L280 941H0z" fill="#1b65c7" opacity=".12"/><path d="M0 0h560L0 560z" fill="#38baff" opacity=".08"/>
-<!-- glass office building on the far left -->
-<g opacity=".62" stroke="#70d9ff" stroke-width="2"><path d="M0 260 120 170l150 68v420L0 735z" fill="url(#glass)"/><path d="m120 170 0 420M195 204v412M0 375l270-50M0 500l270-50M0 625l270-50" opacity=".7"/><path d="m35 235 0 475M75 205v480M230 225v390" opacity=".4"/></g>
-<!-- desk glow and laptop illustration -->
-<ellipse cx="480" cy="760" rx="390" ry="52" fill="#04a9ff" opacity=".2" filter="url(#blur)"/>
-<g transform="translate(180 500)">
- <ellipse cx="275" cy="240" rx="300" ry="25" fill="#020e45" opacity=".55" filter="url(#shadow)"/>
- <path d="M115 15q0-20 22-20h330q24 0 27 23l28 180H139z" fill="#06194f" stroke="#8bdcff" stroke-width="5"/>
- <path d="M130 14h346l23 160H151z" fill="url(#screen)"/>
- <rect x="158" y="38" width="155" height="116" rx="12" fill="#f5fbff"/>
- <g fill="#00b8e8"><rect x="178" y="59" width="18" height="18" rx="4"/><rect x="178" y="94" width="18" height="18" rx="4"/><rect x="178" y="129" width="18" height="18" rx="4"/></g>
- <g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="m182 67 5 5 10-12m-15 46 5 5 10-12m-10 40 5 5 10-12"/></g>
- <g fill="#9ddcff"><rect x="208" y="61" width="75" height="7" rx="3"/><rect x="208" y="96" width="90" height="7" rx="3"/><rect x="208" y="131" width="65" height="7" rx="3"/></g>
- <g fill="#2ed5ff"><rect x="346" y="110" width="18" height="48" rx="3"/><rect x="376" y="85" width="18" height="73" rx="3"/><rect x="406" y="56" width="18" height="102" rx="3"/></g>
- <path d="M75 195h472l-38 28H109z" fill="#d8f4ff" stroke="#5ccfff" stroke-width="3"/>
- <path d="M255 200h120l-12 9h-96z" fill="#7aa8d4"/>
- <circle cx="510" cy="175" r="43" fill="#168bff" stroke="#b5edff" stroke-width="5"/><path d="m490 175 14 14 27-32" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill="url(#bg)" d="M0 0h1672v941H0z"/><path fill="url(#glow)" d="M0 0h1200v941H0z"/>
+<path d="M0 0h690L280 941H0z" fill="#09b9f0" opacity=".08"/>
+<path d="M0 795C240 700 470 760 700 842s420 70 972-8" stroke="url(#wave)" stroke-width="5" opacity=".7" fill="none" filter="url(#glowFx)"/>
+<path d="M0 795C240 700 470 760 700 842s420 70 972-8" stroke="url(#wave)" stroke-width="3" opacity=".9" fill="none"/>
+<path d="M0 850C240 780 430 815 650 875s500 55 1022-18" stroke="#28a8ff" stroke-width="2" opacity=".48" fill="none"/>
+<path fill="url(#dots)" opacity=".45" d="M0 770h1000v171H0z"/>
+<!-- illuminated office tower -->
+<path d="M0 245 130 150 276 204 276 705 0 765Z" fill="#08276f" stroke="#61d9ff" stroke-width="4" opacity=".88"/>
+<path d="m0 245 130-95 146 54-142 93Z" fill="#0a4a9a" stroke="#54d7ff" stroke-width="3"/>
+<path d="M130 150v555M276 204v501M0 345l276-42M0 450l276-42M0 555l276-42M0 660l276-42" stroke="#66dfff" stroke-width="2" opacity=".55"/>
+<path d="m32 222 0 515m48-551v535m50-570v568m49-549v530m49-514v499" stroke="#37bdf5" stroke-width="2" opacity=".32"/>
+<path d="m12 325 254-40M12 430l254-40M12 535l254-40M12 640l254-40" stroke="#8cecff" stroke-width="1.4" opacity=".4"/>
+<path d="M0 245 130 150 276 204" stroke="#a8f4ff" stroke-width="5" opacity=".8" fill="none" filter="url(#glowFx)"/>
+<!-- logo lockup -->
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900" font-style="italic">
+ <text x="58" y="86" font-size="54" fill="#fff" letter-spacing="-2">TASK</text>
+ <text x="58" y="139" font-size="54" fill="#fff" letter-spacing="-2">MANAGER</text>
+ <path d="M60 151h214" stroke="#fff" stroke-width="5"/><path d="M60 151h110" stroke="#00d8ef" stroke-width="6"/>
+ <path d="m190 43 35 0-25 39h-35zM230 43h35l-25 39h-35zM270 43h35l-25 39h-35z" fill="url(#cyan)"/>
+</g>
+<path d="M326 50v102" stroke="#e4f7ff" stroke-width="3" opacity=".9"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#fff" font-weight="800" font-size="21"><text x="354" y="83">INTERNAL</text><text x="354" y="111">TASK MANAGEMENT</text></g>
+<!-- headline -->
+<g font-family="Arial,Helvetica,sans-serif" font-style="italic" font-weight="900" font-size="65" letter-spacing="-2">
+ <text x="55" y="258" fill="#fff">Work Smarter.</text>
+ <text x="55" y="326" fill="#fff">Deliver <tspan fill="#00d9ef">Results.</tspan></text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f5fbff" font-size="20" font-weight="500">
+ <text x="58" y="375">Satu ruang kerja untuk mengelola tugas,</text>
+ <text x="58" y="404">memantau progres, dan meningkatkan</text>
+ <text x="58" y="433">efektivitas kinerja tim.</text>
 </g>
 <!-- plant -->
-<g transform="translate(105 625)"><path d="M52 94V20" stroke="#45c68b" stroke-width="8" stroke-linecap="round"/><path d="M51 48C4 43 0 5 3 0c38 1 55 19 48 48ZM53 65c45-4 53-40 51-48-39 2-56 20-51 48Z" fill="#39d59a"/><path d="M22 91h65l-8 72H31z" fill="#e9f8ff" stroke="#8bdcff" stroke-width="3"/></g>
-<!-- flowing luminous waves -->
-<path d="M0 770c260-120 425 90 710 34 280-55 420-185 962-98v235H0z" fill="#0576d5" opacity=".12"/>
-<path d="M0 790c260-125 430 95 730 38 290-55 450-180 942-100" stroke="url(#wave)" stroke-width="4" opacity=".9"/>
-<path d="M0 812c270-120 430 105 740 50 300-54 440-160 932-82" stroke="#4ddcff" stroke-width="1.5" opacity=".5"/>
-<path d="M0 840c270-105 470 105 770 52 290-52 450-142 902-70" stroke="#168dff" stroke-width="1" opacity=".5"/>
-<path d="M0 700c200-75 420 30 620 0 240-36 410-145 650-140" stroke="#50caff" stroke-width="1" opacity=".12"/>
-<path d="M0 700h380v241H0z" fill="url(#dots)" opacity=".5"/><path d="M1180 680h492v261h-492z" fill="url(#dots)" opacity=".38"/>
-<path d="M1240 0h432v420c-180-45-310-90-432-190z" fill="#2454c7" opacity=".1"/>
+<path d="M165 810v-115" stroke="#00c9a0" stroke-width="12" stroke-linecap="round"/>
+<path d="M164 730C93 704 75 651 87 612c54 5 94 40 77 118Z" fill="url(#leaf)"/>
+<path d="M166 747c18-76 70-105 112-94-1 53-39 91-112 94Z" fill="#20d5a4"/>
+<path d="M162 696c-43-48-39-91-10-122 42 32 51 76 10 122Z" fill="#43e7aa"/>
+<path d="M115 805h102l-13 82h-76z" fill="#dff8ff" opacity=".94" stroke="#7bdcff" stroke-width="4"/>
+<path d="M122 817h88M127 830h80" stroke="#72c9ec" stroke-width="3" opacity=".8"/>
+<!-- laptop shadow -->
+<ellipse cx="545" cy="825" rx="295" ry="28" fill="#001344" opacity=".65" filter="url(#shadow)"/>
+<!-- laptop screen frame -->
+<path d="M286 496Q285 469 316 466h414q32 0 38 30l37 280H310Z" fill="#04194e" stroke="#6be8ff" stroke-width="9"/>
+<path d="M311 500h428l31 250H336Z" fill="url(#screen)" stroke="#1d9eff" stroke-width="4"/>
+<path d="M321 515h402v218H321z" fill="#0872d7" opacity=".2"/>
+<circle cx="520" cy="483" r="4" fill="#a9f7ff"/>
+<!-- dashboard on laptop -->
+<rect x="359" y="548" width="190" height="152" rx="17" fill="#f4fbff"/>
+<rect x="378" y="570" width="18" height="18" rx="4" fill="#00c8ae"/><path d="m382 579 5 5 9-11" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M410 580h110" stroke="#8bdcf4" stroke-width="9" stroke-linecap="round"/>
+<rect x="378" y="610" width="18" height="18" rx="4" fill="#00c8ae"/><path d="m382 619 5 5 9-11" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M410 620h122" stroke="#8bdcf4" stroke-width="9" stroke-linecap="round"/>
+<rect x="378" y="650" width="18" height="18" rx="4" fill="#00c8ae"/><path d="m382 659 5 5 9-11" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M410 660h85" stroke="#8bdcf4" stroke-width="9" stroke-linecap="round"/>
+<path d="M580 694v-68m42 68v-104m42 104V585" stroke="#08d8f1" stroke-width="24" stroke-linecap="round"/>
+<path d="M568 705h116" stroke="#7bdcff" stroke-width="3" opacity=".6"/>
+<!-- laptop base -->
+<path d="m288 776 514 0 77 53q6 8-10 8H238q-18 0-8-12Z" fill="#d9f5ff" stroke="#6adfff" stroke-width="5"/>
+<path d="m444 781 195 0-25 23H468Z" fill="#6faed4"/>
+<path d="M255 829h585" stroke="#fff" stroke-width="3" opacity=".75"/>
+<!-- clipboard -->
+<g transform="rotate(4 785 670)">
+ <rect x="708" y="568" width="150" height="222" rx="18" fill="#f5fbff" stroke="#72ddff" stroke-width="8"/>
+ <rect x="754" y="550" width="62" height="32" rx="10" fill="#d9f4ff" stroke="#68d9ff" stroke-width="6"/>
+ <path d="m731 631 14 14 27-31M731 693l14 14 27-31M731 754l14 14 27-31" stroke="#0788d9" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M784 637h47M784 699h47M784 760h47" stroke="#8acdf0" stroke-width="8" stroke-linecap="round"/>
+</g>
+<!-- large completion badge -->
+<circle cx="846" cy="744" r="70" fill="#00baf0" opacity=".5" filter="url(#glowFx)"/>
+<circle cx="846" cy="744" r="57" fill="#087ee5" stroke="#baf6ff" stroke-width="8"/>
+<path d="m815 744 22 23 44-51" stroke="#fff" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- small accent streaks -->
+<path d="M0 914c170-30 280-12 420 0" stroke="#00d8f3" stroke-width="4" opacity=".7" fill="none"/>
+<text x="48" y="905" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="900" letter-spacing="5" fill="#a8edff">PLAN · TRACK · DELIVER</text>
 </svg>

@@ -11,9 +11,9 @@ export default async function LoginPage({
     <>
       <link
         rel="preload"
-        href="/task-manager-login-wallpaper.webp"
+        href="/task-manager-login-wallpaper.svg"
         as="image"
-        type="image/webp"
+        type="image/svg+xml"
         fetchPriority="high"
       />
       <main className="login-branded">
