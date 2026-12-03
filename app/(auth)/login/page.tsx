@@ -1,4 +1,5 @@
 import { login } from "./actions";
+import { LoginForm } from "@/components/login-form";
 
 export default async function LoginPage({
   searchParams,
@@ -8,37 +9,40 @@ export default async function LoginPage({
   const { error, message } = await searchParams;
 
   return (
-    <main className="login">
-      <section className="login-card">
+    <main className="login login-branded">
+      <section className="login-hero" aria-label="Task Manager introduction">
+        <div className="login-brand-lockup">
+          <img src="/task-manager-logo.svg" alt="Task Manager" className="login-hero-logo" />
+          <span className="login-brand-divider" aria-hidden="true" />
+          <span className="login-brand-caption">INTERNAL<br />TASK MANAGEMENT</span>
+        </div>
+        <div className="login-hero-copy">
+          <h2>Work Smarter.<br />Deliver <span>Results.</span></h2>
+          <p>Satu ruang kerja untuk mengelola tugas, memantau progres, dan meningkatkan efektivitas kinerja tim.</p>
+        </div>
+        <div className="login-hero-footnote">PLAN · TRACK · DELIVER</div>
+      </section>
+
+      <section className="login-card login-card-branded" aria-label="Login">
+        <img src="/task-manager-logo.svg" alt="Task Manager" className="login-card-logo" />
         <h1>Internal Task Management</h1>
-        <p className="muted">Masuk menggunakan email dan password akun yang telah didaftarkan administrator.</p>
+        <p className="login-intro">Masuk menggunakan email dan password akun yang telah didaftarkan administrator.</p>
         {error ? <p className="notice error">{error}</p> : null}
         {message ? <p className="notice ok">{message}</p> : null}
 
-        <form action={login} className="form section">
-          <div className="field">
-            <label>Email login</label>
-            <input name="email" type="email" required autoComplete="email" placeholder="nama@gmail.com" />
-          </div>
-          <div className="field">
-            <label>Password</label>
-            <input name="password" type="password" required autoComplete="current-password" />
-          </div>
-          <p className="muted small" style={{ textAlign: "right", margin: "-4px 0 2px" }}>
-            <a href="/forgot-password">Lupa password?</a>
-          </p>
-          <button className="btn" type="submit">Masuk</button>
-        </form>
+        <LoginForm />
 
-        <div className="section-sm">
-          <a className="btn secondary" href="/guest">Entry as Guest</a>
-          <p className="muted small activation-help">Akses temporer pengembangan · Employee view-only · tidak dapat mengubah atau mengirim data.</p>
+        <div className="login-guest-note">
+          Akses temporer pengembangan · Employee view-only · tidak dapat mengubah atau mengirim data.
         </div>
 
-        <div className="section-sm">
-          <a className="btn secondary activation-trigger" href="/activate-account">Aktivasi Akun</a>
-          <p className="muted small activation-help">Belum punya password? Kirim link aktivasi ke email yang sudah didaftarkan administrator.</p>
-        </div>
+        <a className="btn secondary login-activation" href="/activate-account">
+          <span className="login-action-icon" aria-hidden="true">⌁</span>
+          Aktivasi Akun
+        </a>
+        <p className="muted small activation-help login-activation-help">
+          Belum punya password? Kirim link aktivasi ke email yang sudah didaftarkan administrator.
+        </p>
       </section>
     </main>
   );
