@@ -8,15 +8,7 @@ export default async function LoginPage({
   const { error, message } = await searchParams;
 
   return (
-    <main
-      className="login-branded"
-      style={{
-        backgroundImage: "url('/task-manager-login-background-4k.png')",
-        backgroundPosition: "center center",
-        backgroundSize: "cover",
-        backgroundRepeat: "no-repeat",
-      }}
-    >
+    <main className="login-branded">
       <section className="login-hero" aria-label="Task Manager introduction">
         <div className="login-brand-lockup">
           <img src="/task-manager-logo.svg" alt="Task Manager" className="login-hero-logo" />
