@@ -491,12 +491,16 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 }
 
 
-/* Use a crisp, native vector hero background on desktop; keep mobile layout live. */
+/* Keep the supplied HD wallpaper and the left-side hero visible at every breakpoint. */
 @media (min-width: 761px) {
-  .login-hero { display: none; }
+  .login-hero { display: flex; }
   .login-card-branded { grid-column: 2; }
 }
-
 @media (max-width: 760px) {
-  .login-branded { background-image: none; }
+  .login-branded {
+    background-image: url("/task-manager-login-wallpaper.webp");
+    background-size: cover;
+    background-position: left top;
+    background-repeat: no-repeat;
+  }
 }
