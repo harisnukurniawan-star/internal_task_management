@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { ActiveNavLink } from "@/components/active-nav-link";
 import { logout } from "@/app/(auth)/login/actions";
 
 function NotificationBadge({ count }: { count: number }) {
@@ -53,28 +53,28 @@ export function AppShell({
           <small>{name} · {roleLabel}</small>
         </div>
         <nav className="nav">
-          <Link href="/dashboard">Dashboard</Link>
+          <ActiveNavLink href="/dashboard">Dashboard</ActiveNavLink>
           {supervisor ? (
             <>
-              <Link href="/tasks">Team Tasks</Link>
-              {admin ? <Link href="/employee-entry">Employee Entry Review</Link> : null}
-              <Link href="/reviews" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8 }}>
+              <ActiveNavLink href="/tasks">Team Tasks</ActiveNavLink>
+              {admin ? <ActiveNavLink href="/employee-entry">Employee Entry Review</ActiveNavLink> : null}
+              <ActiveNavLink href="/reviews" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8 }}>
                 <span>Validation & Evaluation</span>
                 <NotificationBadge count={validationCount} />
-              </Link>
-              <Link href="/weekly-feedback">Weekly Feedback</Link>
+              </ActiveNavLink>
+              <ActiveNavLink href="/weekly-feedback">Weekly Feedback</ActiveNavLink>
             </>
           ) : (
             <>
-              <Link href="/my-week">Weekly Assignment</Link>
-              <Link href="/my-tasks" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8 }}>
+              <ActiveNavLink href="/my-week">Weekly Assignment</ActiveNavLink>
+              <ActiveNavLink href="/my-tasks" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8 }}>
                 <span>My Tasks</span>
                 <NotificationBadge count={assignmentCount} />
-              </Link>
-              <Link href="/weekly-feedback">Weekly Feedback</Link>
+              </ActiveNavLink>
+              <ActiveNavLink href="/weekly-feedback">Weekly Feedback</ActiveNavLink>
             </>
           )}
-          <Link href="/leaderboard">Leaderboard</Link>
+          <ActiveNavLink href="/leaderboard">Leaderboard</ActiveNavLink>
           <Link
               href="/manage-goals"
               style={{
@@ -115,7 +115,7 @@ export function AppShell({
                   }}
                 />
               </span>
-            </Link>
+            </ActiveNavLink>
         </nav>
         <form action={logout} style={{ marginTop: "auto" }}><button className="btn secondary" type="submit">Keluar</button></form>
       </aside>
