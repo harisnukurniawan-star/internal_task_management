@@ -528,3 +528,71 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   }
   .login-card-branded { grid-column: 1; }
 }
+
+/* Sidebar refresh: restrained active navigation and subtle cyan wave motif at the bottom only. */
+.sidebar {
+  isolation: isolate;
+  overflow: hidden;
+  background: #071f69;
+}
+.sidebar::before,
+.sidebar::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  left: -24%;
+  width: 150%;
+  height: 34%;
+  bottom: -8%;
+  border-radius: 52% 48% 0 0 / 18% 24% 0 0;
+  transform: rotate(-7deg);
+}
+.sidebar::before {
+  background:
+    radial-gradient(ellipse at 70% 4%, rgba(0, 205, 242, .28), transparent 54%),
+    linear-gradient(165deg, rgba(0, 71, 178, .08) 12%, rgba(0, 117, 222, .32) 58%, rgba(0, 28, 103, .04) 100%);
+  border-top: 2px solid rgba(0, 210, 245, .72);
+  box-shadow: 0 -8px 22px rgba(0, 194, 240, .12);
+}
+.sidebar::after {
+  left: -34%;
+  bottom: -17%;
+  width: 170%;
+  height: 29%;
+  transform: rotate(8deg);
+  background: linear-gradient(160deg, rgba(0, 55, 151, .02), rgba(0, 111, 220, .24) 58%, rgba(0, 27, 92, .08));
+  border-top: 1px solid rgba(31, 177, 245, .52);
+}
+.sidebar > .brand,
+.sidebar > .nav,
+.sidebar > form {
+  position: relative;
+  z-index: 1;
+}
+.nav a {
+  position: relative;
+  border: 1px solid transparent;
+  border-left: 3px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: #fff;
+  opacity: .94;
+  transition: background-color .2s ease, border-left-color .2s ease, opacity .2s ease;
+}
+.nav a:hover {
+  background: rgba(255, 255, 255, .07);
+  opacity: 1;
+}
+.nav a.active {
+  background: rgba(61, 91, 169, .58);
+  border-color: transparent;
+  border-left-color: #16c8ed;
+  color: #fff;
+  opacity: 1;
+  font-weight: 700;
+  box-shadow: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav a { transition: none; }
+}
