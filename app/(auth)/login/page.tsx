@@ -9,19 +9,6 @@ export default async function LoginPage({
 
   return (
     <main className="login-branded">
-      <section className="login-hero" aria-label="Task Manager introduction">
-        <div className="login-brand-lockup">
-          <img src="/task-manager-logo.svg" alt="Task Manager" className="login-hero-logo" />
-          <span className="login-brand-divider" aria-hidden="true" />
-          <span className="login-brand-caption">INTERNAL<br />TASK MANAGEMENT</span>
-        </div>
-        <div className="login-hero-copy">
-          <h2>Work Smarter.<br />Deliver <span>Results.</span></h2>
-          <p>Satu ruang kerja untuk mengelola tugas, memantau progres, dan meningkatkan efektivitas kinerja tim.</p>
-        </div>
-        <div className="login-hero-footnote">PLAN · TRACK · DELIVER</div>
-      </section>
-
       <section className="login-card-branded" aria-label="Login">
         <img src="/task-manager-logo-dark.svg" alt="Task Manager" className="login-card-logo" />
         <h1>Internal Task Management</h1>
