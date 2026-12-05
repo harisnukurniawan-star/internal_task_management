@@ -75,7 +75,7 @@ export function AppShell({
             </>
           )}
           <ActiveNavLink href="/leaderboard">Leaderboard</ActiveNavLink>
-          <Link
+          <ActiveNavLink
               href="/manage-goals"
               style={{
                 display: "flex",
