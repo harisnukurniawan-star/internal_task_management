@@ -507,7 +507,7 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 @media (min-width: 761px) {
   .login-branded {
     background-size: auto 100%;
-    background-position: center center;
+    background-position: left center;
     background-repeat: no-repeat;
     background-color: #071f69;
   }
