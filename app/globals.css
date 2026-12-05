@@ -196,7 +196,7 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   position: relative;
   isolation: isolate;
   background-color: #071f69;
-  background-image: url("/task-manager-login-background-4k.png"), url("/task-manager-login-wallpaper.svg");
+  background-image: url("/task-manager-login-background-4k.png");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -505,7 +505,7 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 /* Show the full pushed hero raster at 100% viewport height, preserving its 16:9 ratio. */
 @media (min-width: 761px) {
   .login-branded {
-    background-size: auto 100%, cover;
+    background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
     background-color: #071f69;
