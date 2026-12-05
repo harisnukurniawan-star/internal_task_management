@@ -536,3 +536,35 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
     width: min(100%, 400px);
   }
 }
+
+
+/* Correct the desktop composition: one continuous full-bleed artwork with a compact floating login card. */
+@media (min-width: 761px) {
+  .login-branded {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: end;
+    align-items: center;
+    padding: 14px 4vw;
+    background-image: url("/task-manager-login-background-4k.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: #071f69;
+  }
+  .login-card-branded {
+    width: min(100%, 440px);
+    padding: 16px 24px;
+    border-radius: 22px;
+  }
+  .login-card-logo { width: min(185px, 60%); margin-bottom: 5px; }
+  .login-card-branded h1 { font-size: 20px; }
+  .login-intro { margin: 6px auto 11px; font-size: 13px; line-height: 1.3; }
+  .login-form { gap: 7px; }
+  .login-field { gap: 4px; }
+  .login-field label { font-size: 12px; }
+  .login-input-wrap { min-height: 42px; }
+  .login-input-wrap input { height: 38px; }
+  .login-card-branded .btn { min-height: 42px; }
+  .login-guest-note { margin: 3px 0 7px; font-size: 10px; }
+  .login-activation-help { margin-top: 4px; font-size: 10px; line-height: 1.25; }
+}
