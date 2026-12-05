@@ -528,3 +528,11 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   }
   .login-card-branded { grid-column: 1; }
 }
+
+
+/* Login mockup alignment: match the reference card proportions without changing auth behavior. */
+@media (min-width: 761px) {
+  .login-card-branded {
+    width: min(100%, 400px);
+  }
+}
