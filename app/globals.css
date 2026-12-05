@@ -568,3 +568,19 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   .login-guest-note { margin: 3px 0 7px; font-size: 10px; }
   .login-activation-help { margin-top: 4px; font-size: 10px; line-height: 1.25; }
 }
+
+
+/* Final visual correction: use the continuous full-canvas wallpaper artwork, not the left-panel PNG. */
+@media (min-width: 761px) {
+  .login-branded {
+    background-image: url("/task-manager-login-wallpaper.svg") !important;
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-color: #071f69;
+  }
+  .login-card-branded {
+    width: min(100%, 480px);
+    justify-self: end;
+  }
+}
