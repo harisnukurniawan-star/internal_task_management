@@ -500,3 +500,13 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 @media (max-width: 760px) {
   .login-branded { background-image: none; }
 }
+
+
+/* Fit the complete raster artwork to the desktop viewport without cropping. */
+@media (min-width: 761px) {
+  .login-branded {
+    background-size: 100% 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
+  }
+}
