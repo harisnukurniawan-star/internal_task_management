@@ -491,23 +491,40 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
 }
 
 
-/* Approved login composition: original artwork full-bleed, real login card layered on the clear right side. */
+/* Approved login composition: preserve the exact 16:9 artwork and place the live login card in its open right-hand area. */
 @media (min-width: 761px) {
   .login-hero { display: none; }
-  .login-card-branded { grid-column: 2; }
   .login-branded {
-    background-size: cover;
-    background-position: center center;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: end;
+    align-items: center;
+    padding: clamp(16px, 2.2vw, 42px) clamp(24px, 5vw, 96px);
+    background-image: url("/task-manager-login-background.webp");
+    background-size: auto 100%;
+    background-position: left center;
     background-repeat: no-repeat;
     background-color: #071f69;
+  }
+  .login-card-branded {
+    grid-column: 1;
+    justify-self: end;
+    width: min(100%, 480px);
+    margin: 0;
   }
 }
 
 @media (max-width: 760px) {
   .login-branded {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    background-image: url("/task-manager-login-background.webp");
     background-size: 100% auto;
     background-position: center top;
     background-repeat: no-repeat;
+    background-color: #071f69;
     padding-top: clamp(220px, 56.25vw, 390px);
   }
+  .login-card-branded { grid-column: 1; }
 }
