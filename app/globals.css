@@ -501,7 +501,7 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
     align-items: center;
     padding: clamp(16px, 2.2vw, 42px) clamp(24px, 5vw, 96px);
     background-image: url("/task-manager-login-hero.png");
-    background-size: contain;
+    background-size: 120% 100%;
     background-position: center center;
     background-repeat: no-repeat;
     background-color: #071f69;
