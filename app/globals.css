@@ -196,7 +196,7 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
   position: relative;
   isolation: isolate;
   background-color: #071f69;
-  background-image: url("/task-manager-login-hero.png");
+  background-image: url("/task-manager-login-hero.png?v=b7337db");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -500,8 +500,8 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
     justify-items: end;
     align-items: center;
     padding: clamp(16px, 2.2vw, 42px) clamp(24px, 5vw, 96px);
-    background-image: url("/task-manager-login-hero.png");
-    background-size: 120% 100%;
+    background-image: url("/task-manager-login-hero.png?v=b7337db");
+    background-size: 100% 100%;
     background-position: center center;
     background-repeat: no-repeat;
     background-color: #071f69;
@@ -519,8 +519,8 @@ th{background:var(--blue-soft);color:var(--navy2);font-weight:700;white-space:no
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
-    background-image: url("/task-manager-login-hero.png");
-    background-size: 100% auto;
+    background-image: url("/task-manager-login-hero.png?v=b7337db");
+    background-size: 100% 100%;
     background-position: center top;
     background-repeat: no-repeat;
     background-color: #071f69;
