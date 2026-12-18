@@ -1,7 +1,6 @@
 import type { createClient } from "@/lib/supabase/server";
 
 type Database = Awaited<ReturnType<typeof createClient>>;
-const WIB_OFFSET = 7 * 60 * 60 * 1000;
 
 export const SELF_FEEDBACK_QUESTIONS = [
   { key: "performance", label: "Performance", statement: "Saya merasa puas dengan pencapaian pekerjaan saya minggu ini." },
@@ -10,27 +9,12 @@ export const SELF_FEEDBACK_QUESTIONS = [
 ] as const;
 
 export function weeklyFeedbackCandidates(now = new Date()): string[] {
-  const local = new Date(now.getTime() + WIB_OFFSET);
-  const weekday = local.getUTCDay() || 7; // Monday=1 … Sunday=7
-  local.setUTCDate(local.getUTCDate() - (weekday - 1));
-  const currentMonday = local.toISOString().slice(0, 10);
-  local.setUTCDate(local.getUTCDate() - 7);
-  const previousMonday = local.toISOString().slice(0, 10);
-
-  // Carryover is considered first on Monday–Wednesday; the current week's
-  // self-assessment is available Wednesday–Friday after a task submission.
-  if (weekday === 1 || weekday === 2) return [previousMonday];
-  if (weekday === 3) return [previousMonday, currentMonday];
-  if (weekday === 4 || weekday === 5) return [currentMonday];
-  return [];
-}
-
-export function weekRangeUTC(monday: string) {
-  const start = Date.parse(monday + "T00:00:00Z") - WIB_OFFSET;
-  return {
-    start: new Date(start).toISOString(),
-    end: new Date(start + 7 * 24 * 60 * 60 * 1000).toISOString(),
-  };
+  // Weekly feedback is open only on Thursday and Friday in Asia/Jakarta.
+  const local = new Date(now.getTime() + 7 * 60 * 60 * 1000);
+  const weekday = local.getUTCDay(); // 4=Thursday, 5=Friday
+  if (weekday !== 4 && weekday !== 5) return [];
+  local.setUTCDate(local.getUTCDate() - ((weekday + 6) % 7));
+  return [local.toISOString().slice(0, 10)];
 }
 
 export async function getPendingWeeklyFeedback(
@@ -44,14 +28,6 @@ export async function getPendingWeeklyFeedback(
   if (feedbackError) throw feedbackError;
   const completed = new Set((filled ?? []).map((row) => String(row.week_start)));
 
-  for (const monday of candidates) {
-    if (completed.has(monday)) continue;
-    const { start, end } = weekRangeUTC(monday);
-    const { data: claims, error: claimsError } = await supabase.from("task_claims")
-      .select("id,evidence_files!inner(id)").eq("employee_id", employeeId)
-      .gte("submitted_at", start).lt("submitted_at", end).limit(1);
-    if (claimsError) throw claimsError;
-    if (claims?.length) return monday;
-  }
-  return null;
+  const monday = candidates[0];
+  return completed.has(monday) ? null : monday;
 }
