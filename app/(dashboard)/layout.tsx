@@ -1,7 +1,7 @@
 import { AppShell } from "@/components/app-shell";
 import { WeeklyFeedbackGate } from "@/components/weekly-feedback-gate";
 import { requireProfile } from "@/lib/auth";
-import { getPendingWeeklyFeedback } from "@/lib/weekly-feedback";
+import { getPendingWeeklyFeedback, weeklyFeedbackCandidates } from "@/lib/weekly-feedback";
 
 export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
   const { supabase, profile } = await requireProfile();
@@ -10,6 +10,8 @@ export default async function DashboardLayout({ children }: { children: React.Re
   let validationCount = 0;
   let assignmentCount = 0;
   let pendingFeedbackWeek: string | null = null;
+  let feedbackCheckFailed = false;
+  const feedbackWeek = profile.role === "employee" ? weeklyFeedbackCandidates()[0] ?? null : null;
 
   if (supervisor) {
     const { count } = await supabase
@@ -17,7 +19,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
       .select("id", { count: "exact", head: true })
       .eq("status", "submitted");
     validationCount = count ?? 0;
-  } else {
+  } else if (profile.role === "employee") {
     const { data: employee } = await supabase
       .from("employees")
       .select("id")
@@ -32,14 +34,17 @@ export default async function DashboardLayout({ children }: { children: React.Re
         .eq("assigned_to", employee.id)
         .eq("status", "assigned");
       assignmentCount = count ?? 0;
-      // Query only the employee's own submitted claims and feedback (RLS scoped).
-      // The Monday–Wednesday catch-up has priority over Wednesday's new week.
-      try {
-        pendingFeedbackWeek = await getPendingWeeklyFeedback(supabase, employee.id);
-      } catch {
-        // Do not lock the entire application on a temporary database failure.
-        // The staff feedback page reports retrieval failures explicitly.
+      if (feedbackWeek) {
+        try {
+          pendingFeedbackWeek = await getPendingWeeklyFeedback(supabase, employee.id);
+        } catch {
+          feedbackCheckFailed = true;
+        }
       }
+    } else if (feedbackWeek) {
+      // Fail closed: an employee account without an active employee mapping
+      // must not bypass the mandatory weekly feedback gate.
+      feedbackCheckFailed = true;
     }
   }
 
@@ -51,7 +56,9 @@ export default async function DashboardLayout({ children }: { children: React.Re
       assignmentCount={assignmentCount}
     >
       {children}
-      {!supervisor && pendingFeedbackWeek ? <WeeklyFeedbackGate weekStart={pendingFeedbackWeek} /> : null}
+      {profile.role === "employee" && feedbackWeek && (pendingFeedbackWeek || feedbackCheckFailed) ? (
+        <WeeklyFeedbackGate weekStart={pendingFeedbackWeek ?? feedbackWeek} checkFailed={feedbackCheckFailed} />
+      ) : null}
     </AppShell>
   );
 }

@@ -103,8 +103,7 @@ export async function StaffWeeklyFeedbackPage({
         </section>
       ) : !pendingError ? (
         <div className="notice neutral" style={{ flex: "0 0 auto" }}>
-          Tidak ada kewajiban feedback yang aktif. Form tersedia Rabu–Jumat setelah ada submission task minggu berjalan,
-          atau Senin–Rabu berikutnya untuk minggu sebelumnya yang belum diisi.
+          Tidak ada kewajiban feedback yang aktif. Pengisian wajib dibuka setiap Kamis dan Jumat untuk minggu berjalan.
         </div>
       ) : null}
 
